@@ -1,9 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.collectivemoves.com/</loc><lastmod>2026-11-12</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.collectivemoves.com/team.html</loc><lastmod>2026-11-12</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.collectivemoves.com/seminars.html</loc><lastmod>2026-11-12</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.collectivemoves.com/resources.html</loc><lastmod>2026-11-12</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.collectivemoves.com/faq.html</loc><lastmod>2026-11-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.collectivemoves.com/media.html</loc><lastmod>2026-11-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.collectivemoves.com/</loc><lastmod>2026-12-08</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.collectivemoves.com/team.html</loc><lastmod>2026-11-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.collectivemoves.com/faq.html</loc><lastmod>2026-11-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.collectivemoves.com/dallas.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.collectivemoves.com/addison.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.collectivemoves.com/park-cities.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.collectivemoves.com/senior-real-estate.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.collectivemoves.com/downsizing.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.collectivemoves.com/selling-a-parents-home.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.collectivemoves.com/moving-to-senior-living.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.collectivemoves.com/media.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.collectivemoves.com/seminars.html</loc><lastmod>2026-11-21</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.collectivemoves.com/resources.html</loc><lastmod>2026-11-21</lastmod><priority>0.5</priority></url>
 </urlset>
